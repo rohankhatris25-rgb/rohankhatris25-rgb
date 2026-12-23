@@ -1,16 +1,54 @@
-## Hi there 👋
+# Hi, I'm Rohan Khatri! 👋
 
-<!--
-**rohankhatris25-rgb/rohankhatris25-rgb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 👨‍💻 Aspiring Software Developer | IT Student
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! I'm a student passionate about learning programming, exploring new technologies, and building projects that improve my development skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 Currently working on **GymEase – Gym Management System**
+- 🌱 Learning **React Native, Django, Python, and MySQL**
+- 💻 Interested in **Web Development, Mobile App Development, and Software Engineering**
+- 🎯 Goal: To become a skilled software developer.
+- 📍 Based in Nepal
+
+---
+
+### 🛠️ Languages and Technologies
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=python,java,js,html,css,react,django,mysql,oracle,git,github,vscode](https://skillicons.dev/icons?i=python,java,js,html,css,react,django,mysql,oracle,git,github,vscode)" /> \</p>
+
+---
+
+### 🚀 Featured Project
+
+**GymEase – Gym Management System**
+
+A gym management project designed to simplify gym operations, including:
+
+- Member Management
+- Membership Management
+- Attendance Tracking
+- Trainer Management
+- Payment Management
+- Admin Dashboard
+
+**Technologies:** React Native, Django, MySQL
+
+---
+
+### 📊 GitHub Statistics
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=rohankhatri25-rgb&show_icons=true&theme=tokyonight](https://github-readme-stats.vercel.app/api?username=rohankhatri25-rgb\&show_icons=true\&theme=tokyonight)" height="165"/>
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=rohankhatri25-rgb&layout=compact&theme=tokyonight](https://github-readme-stats.vercel.app/api/top-langs/?username=rohankhatri25-rgb\&layout=compact\&theme=tokyonight)" height="165"/>
+\</p>
+
+---
+
+### 🤝 Connect With Me
+
+- 🐙 GitHub: [@rohankhatri25-rgb](https://github.com/rohankhatri25-rgb)
+
+---
+
+⭐ Thanks for visiting my profile! Feel free to explore my repositories and projects.
+
